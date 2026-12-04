@@ -1,0 +1,30 @@
+[
+  {
+    "id": "story-sharma-family-gulmarg",
+    "tourist_name": "Sharma Family & Friends (Delhi)",
+    "location": "Gulmarg & Dal Lake, Kashmir",
+    "travel_date": "2026-10-18",
+    "photos": [
+      "/images/gulmarg-gondola.jpg",
+      "/images/hero-dal-lake.jpg",
+      "/images/houseboat-luxury.jpg"
+    ],
+    "photo_url": "/images/gulmarg-gondola.jpg",
+    "experience": "Our 6-day family vacation with 4Ever Miles was absolutely flawless! From our private cab pickup at Srinagar airport to the Gondola Phase 2 ride in Gulmarg and our serene night on Dal Lake in a heritage houseboat. The team took personal care of our parents and children.",
+    "created_at": "2026-10-20T10:00:00.000Z"
+  },
+  {
+    "id": "story-patel-group-pahalgam",
+    "tourist_name": "Dr. Sneha & Group (Mumbai)",
+    "location": "Pahalgam, Betaab Valley & Sonamarg",
+    "travel_date": "2026-09-12",
+    "photos": [
+      "/images/pahalgam-valley.jpg",
+      "/images/sonamarg-glacier.jpg",
+      "/images/doodhpathri-meadows.jpg"
+    ],
+    "photo_url": "/images/pahalgam-valley.jpg",
+    "experience": "Mesmerizing views of Betaab Valley and Thajiwas Glacier! Everything was smoothly coordinated without any rush. Honest local guidance, courteous driver, and warm hospitality throughout our trip.",
+    "created_at": "2026-09-15T14:30:00.000Z"
+  }
+]
