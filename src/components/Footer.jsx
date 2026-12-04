@@ -103,6 +103,7 @@ export default function Footer() {
               <li><Link to="/honeymoon" className="hover:text-white transition">Honeymoon Specials</Link></li>
               <li><Link to="/activities" className="hover:text-white transition">Adventure & Activities</Link></li>
               <li><Link to="/travel-stories" className="hover:text-white transition">Our Travel Stories</Link></li>
+              <li><Link to="/about" className="hover:text-white transition">About Us</Link></li>
               <li><Link to="/contact" className="hover:text-white transition">Contact & Support</Link></li>
             </ul>
           </div>

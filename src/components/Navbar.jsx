@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { to: '/honeymoon', label: 'Honeymoon' },
   { to: '/activities', label: 'Activities' },
   { to: '/travel-stories', label: 'Travel Stories' },
+  { to: '/about', label: 'About Us' },
   { to: '/contact', label: 'Contact' },
 ];
 

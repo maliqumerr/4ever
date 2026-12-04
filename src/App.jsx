@@ -18,6 +18,7 @@ import TransportPage from './pages/TransportPage';
 import TravelStoriesPage from './pages/TravelStoriesPage';
 import OwnerStoriesManagerPage from './pages/OwnerStoriesManagerPage';
 import ContactPage from './pages/ContactPage';
+import AboutPage from './pages/AboutPage';
 import LegalPage from './pages/LegalPage';
 import AdminPage from './pages/AdminPage';
 
@@ -49,6 +50,7 @@ export default function App() {
               <Route path="/honeymoon" element={<HoneymoonPage />} />
               <Route path="/activities" element={<ActivitiesPage />} />
               <Route path="/travel-stories" element={<TravelStoriesPage />} />
+              <Route path="/about" element={<AboutPage />} />
               <Route path="/manage-travel-stories-4em-owner" element={<OwnerStoriesManagerPage />} />
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/privacy-policy" element={<LegalPage type="privacy" />} />
