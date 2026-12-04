@@ -145,9 +145,9 @@ export default function AboutPage() {
           <div className="lg:col-span-5 bg-[#122D21] p-6 sm:p-8 flex flex-col justify-between">
             <div className="relative rounded-2xl overflow-hidden border border-white/15 bg-[#1B4332] aspect-[4/5] flex items-center justify-center">
               <img
-                src="/images/srinagar-mughal-garden.jpg"
+                src="/images/founder-umer.jpg"
                 alt="Umer Farooq Malik — Founder of 4Ever Miles"
-                className="w-full h-full object-cover opacity-85"
+                className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#122D21] via-transparent to-transparent" />
               <div className="absolute bottom-4 left-4 right-4 bg-black/55 backdrop-blur-md rounded-2xl p-4 border border-white/15 text-white">
